@@ -13,7 +13,9 @@
 O vídeo do semáforo pareceu vídeo de criança. Todo vídeo do canal tem que ser maduro, para público adulto:
 - **Visual:** 3D low-poly com luz e sombra de verdade, proporções reais, cores sóbrias (nada de cores de brinquedo, olhos gigantes, coisas sorrindo, objetos com carinha).
 - **Câmera de documentário:** movimentos lentos e firmes, close nos detalhes, corte mostrando o mecanismo por dentro, cena de rua real (carros, pedestres e prédios em escala certa).
-- **Narração:** séria e direta, como documentário curto. Sem "oi, amiguinhos", sem exclamação a cada frase, sem piadinha boba.
+- **Narração: séria mas engraçada.** Base de documentário (informação certa, tom firme), com humor de adulto: ironia, desabafo de quem vive aquilo no dia a dia, falando como gente de verdade fala. Ex.: "a porcaria do sinal vermelho", "aquele sinal que fecha justo quando você chega", "mais 2 minutos parado olhando pro nada".
+  - Palavras do dia a dia tipo "porcaria", "droga", "maldito", "raio de" são bem-vindas em alguns momentos (umas 2 a 4 por vídeo, sem palavrão pesado, para não perder monetização).
+  - O humor vem da situação real e da irritação que todo mundo sente, não de voz de desenho. Sem "oi, amiguinhos", sem tom fofo, sem piada de criança.
 - **Conteúdo:** explicar o porquê de verdade, com dados reais (tempos, normas, engenharia), nada de explicação simplificada para criança.
 - **Som:** trilha discreta e efeitos realistas. Nada de "boing", apito de desenho ou música infantil.
-- Dúvida entre fofo e sério: escolher o sério.
+- Dúvida entre fofo e sério: escolher o sério. O certo é **sério com humor de adulto**, nunca fofo.
