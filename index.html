@@ -34,6 +34,7 @@ a{color:inherit;text-decoration:none}
 .featured .new{display:inline-block;background:var(--coral);color:#fff;font:700 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:20px}
 .featured h2{font:800 19px/1.15 var(--display);margin:8px 0 4px;letter-spacing:-.01em}
 .featured p{margin:0;color:#5B6475;font-size:14px;line-height:1.4}
+.featured .price{display:flex;align-items:baseline;gap:8px;margin-top:6px}.featured .price del{color:#8A93A6;font-size:14px}.featured .price b{font:800 22px/1 var(--display);color:var(--coral)}
 .featured:hover{transform:translateY(-2px)}
 
 .link{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:16px;transition:transform .15s,border-color .15s}
@@ -69,15 +70,16 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;margin-top:22px}
   <a class="featured" href="ebook/">
     <img src="img/capa.jpg" alt="Capa do e-book Tudo pelo Celular" width="92" height="130">
     <div>
-      <span class="new">Novo e-book</span>
+      <span class="new">Oferta de lançamento</span>
       <h2>Tudo pelo Celular</h2>
-      <p>Crie vídeos com IA usando ChatGPT + Claude, sem computador. Veja o que tem dentro.</p>
+      <p>Crie vídeos com IA usando ChatGPT + Claude, sem computador.</p>
+      <div class="price"><del>R$ 59,90</del><b>R$ 37</b></div>
     </div>
   </a>
 
   <a class="link buy" href="https://go.hotmart.com/F108474179J">
     <span class="ic"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 7h13l-1.5 8.5H7.5L6 4H3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19.5" r="1.4" fill="#fff"/><circle cx="16.5" cy="19.5" r="1.4" fill="#fff"/></svg></span>
-    <span class="txt">Comprar o e-book<small>Acesso imediato pela Hotmart</small></span>
+    <span class="txt">Comprar por R$ 37<small>Preço de lançamento · acesso imediato</small></span>
     <span class="go" aria-hidden="true">→</span>
   </a>
 
